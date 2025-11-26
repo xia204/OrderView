@@ -68,8 +68,8 @@
         <v-list nav density="compact">
           <v-list-item prepend-icon="mdi-home" title="Inicio" to="/home" />
           <v-list-item prepend-icon="mdi-cart" title="Ordenar" to="/orders" />
-          <v-list-item prepend-icon="mdi-email" title="Pedidos" to="/inbox" />
-          <v-list-item prepend-icon="mdi-list" title="Consultar" to="/list-orders"/>
+          <v-list-item prepend-icon="mdi-gift-outline" title="Pedidos" to="/inbox" />
+          <!--<v-list-item prepend-icon="mdi-list" title="Consultar" to="/list-orders"/>-->
         </v-list>
       </v-navigation-drawer>
     </template>
